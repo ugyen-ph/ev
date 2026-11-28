@@ -3,28 +3,22 @@ import { NavLink } from 'react-router-dom';
 import {
   LayoutDashboard,
   Zap,
-  Activity,
+  Flag,
   Users,
   CreditCard,
-  BarChart3,
-  AlertTriangle,
   Bell,
   LogOut,
   PlayCircle,
   ListOrdered,
-  Flag,
   X,
 } from 'lucide-react';
 
 const navItems = [
   { name: 'Dashboard', path: '/', icon: <LayoutDashboard size={18} /> },
   { name: 'Station Management', path: '/chargers', icon: <Zap size={18} /> },
-  { name: 'OCPP Monitoring', path: '/ocpp', icon: <Activity size={18} /> },
   { name: 'User Management', path: '/users', icon: <Users size={18} /> },
   { name: 'Waitlist', path: '/waitlist', icon: <ListOrdered size={18} /> },
   { name: 'Reports', path: '/reports', icon: <Flag size={18} /> },
-  { name: 'Analytics', path: '/analytics', icon: <BarChart3 size={18} /> },
-  { name: 'Fault Logs', path: '/faults', icon: <AlertTriangle size={18} /> },
   { name: 'Simulation', path: '/simulation-control', icon: <PlayCircle size={18} /> },
   { name: 'Notifications', path: '/notifications', icon: <Bell size={18} /> },
 ];
