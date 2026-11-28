@@ -8,7 +8,7 @@
     "dev:all": "concurrently \"npm run dev:user\" \"npm run dev:admin\" \"npm run dev:server\"",
     "dev:user": "vite",
     "dev:admin": "cd admin && npm run dev",
-    "dev:server": "cd server && node index.js",
+    "dev:server": "cd ../backend && node server.js",
     "autopush": "node autopush.mjs",
     "build": "vite build",
     "lint": "eslint .",
